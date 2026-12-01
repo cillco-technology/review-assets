@@ -1,0 +1,37 @@
+# Review assets
+
+Static images for the comments that Cillco's AI code review and AI security review post on
+pull requests. GitHub loads comment images anonymously, so they are served from this public
+repository through GitHub Pages:
+
+```
+https://cillco-technology.github.io/review-assets/v1/<file>.svg
+```
+
+The repository holds only these images. Do not add code, configuration or data.
+
+## Files in `v1/`
+
+| File | Use |
+|---|---|
+| `banner-code-passed.svg` | Code review header, gate passed |
+| `banner-code-blocked.svg` | Code review header, gate blocked |
+| `banner-security-items.svg` | Security review header, items to check |
+| `banner-security-clear.svg` | Security review header, no findings |
+| `sev-critical.svg`, `sev-high.svg`, `sev-medium.svg`, `sev-low.svg`, `sev-nitpick.svg` | Severity pills |
+| `rule.svg` | Gold divider between severity groups |
+| `mark.svg` | Small Cillco mark in the footer |
+
+## Style
+
+Cillco NXT palette: dark green `#14322c`, green `#176b58`, mint `#70c7aa`, logo gold `#cd9d4d`,
+ink `#17221f`. Severity fills: Critical `#a23b32`, High `#965d24`, Medium `#cd9d4d`,
+Low `#315f8c`, Nitpick `#6f7674`. Text uses Inter with system-font fallbacks; each text element
+sets `textLength`, so the layout is the same whichever font the viewer has. The banners embed
+the white Cillco logo from `source/cillco-logo-white.png`.
+
+## Changing an image
+
+Published files are referenced by comments that already exist, so never change a file in
+`v1/` in a way that changes its meaning. Add a new version folder (`v2/`) for a redesign and
+point the review workflows at it.
