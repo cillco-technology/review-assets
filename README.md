@@ -1,7 +1,7 @@
 # Review assets
 
-Static images for the comments that Cillco's AI code review and AI security review post on
-pull requests. GitHub loads comment images anonymously, so they are served from this public
+Static images for the comments that Cillco's AI code review, AI security review and compiler and
+analyzer report post on pull requests. GitHub loads comment images anonymously, so they are served from this public
 repository through GitHub Pages:
 
 ```
@@ -21,6 +21,10 @@ The repository holds only these images. Do not add code, configuration or data.
 | `sev-critical.svg`, `sev-high.svg`, `sev-medium.svg`, `sev-low.svg`, `sev-nitpick.svg` | Severity pills |
 | `rule.svg` | Gold divider between severity groups |
 | `mark.svg` | Small Cillco mark in the footer |
+| `banner-analyzers-passed.svg` | Compiler and analyzer report header, build passed |
+| `banner-analyzers-failed.svg` | Compiler and analyzer report header, build failed |
+| `banner-analyzers-clean.svg` | Compiler and analyzer report header, no findings |
+| `sev-error.svg`, `sev-warning.svg`, `sev-note.svg`, `sev-none.svg` | SARIF level pills for the analyzer report |
 
 ## Style
 
