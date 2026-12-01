@@ -24,7 +24,7 @@ The repository holds only these images. Do not add code, configuration or data.
 
 ## Style
 
-Cillco NXT palette: dark green `#14322c`, green `#176b58`, mint `#70c7aa`, logo gold `#cd9d4d`,
+Cillco palette: dark green `#14322c`, green `#176b58`, mint `#70c7aa`, logo gold `#cd9d4d`,
 ink `#17221f`. Severity fills: Critical `#a23b32`, High `#965d24`, Medium `#cd9d4d`,
 Low `#315f8c`, Nitpick `#6f7674`. All text is drawn as Inter
 (SIL Open Font License) glyph outlines, because images loaded in a comment cannot use web
