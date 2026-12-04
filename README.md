@@ -25,6 +25,13 @@ The repository holds only these images. Do not add code, configuration or data.
 | `banner-analyzers-failed.svg` | Compiler and analyzer report header, build failed |
 | `banner-analyzers-clean.svg` | Compiler and analyzer report header, no findings |
 | `sev-error.svg`, `sev-warning.svg`, `sev-note.svg`, `sev-none.svg` | SARIF level pills for the analyzer report |
+| `banner-coverage-up.svg` | Coverage report header, line coverage increased |
+| `banner-coverage-down.svg` | Coverage report header, line coverage decreased |
+| `banner-coverage-unchanged.svg` | Coverage report header, line coverage unchanged |
+| `banner-coverage-no-baseline.svg` | Coverage report header, no target-branch measurement to compare with |
+| `banner-coverage-incomplete.svg` | Coverage report header, this run's coverage is incomplete |
+| `trend-up.svg`, `trend-down.svg`, `trend-unchanged.svg`, `trend-na.svg` | Change pills for the coverage report |
+| `meter-0.svg` … `meter-100.svg` | Coverage bars in 5 % steps for the coverage report; round the value down to the step |
 
 ## Style
 
